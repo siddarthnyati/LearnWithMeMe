@@ -18,7 +18,7 @@ A grid of authentic native-language memes — four per language across seven lan
 
 ## Why this exists
 
-I'm applying for the Senior PM role on the Duolingo English Test, and I wanted to show up with something more honest than a slide deck. Duolingo is world-class at teaching you the language; this is a sketch of the surface that teaches you the people. The product reasoning — insight, principles, content strategy, anti-features, metrics, rollout, risks — is in the [PRD](PRD.md).
+I wanted to explore what Duolingo could do for the people behind a language, with something more honest than a slide deck. Duolingo is world-class at teaching you the language; this is a sketch of the surface that teaches you the people. The product reasoning — insight, principles, content strategy, anti-features, metrics, rollout, risks — is in the [PRD](PRD.md).
 
 ## How it's built
 
@@ -33,4 +33,4 @@ Open `index.html` in a browser. That's the whole setup.
 
 ---
 
-Made by **Siddarth Nyati** — applying for Senior PM, DET at Duolingo. Not affiliated with Duolingo (yet). The characters here are original; Duolingo's own cast stays theirs.
+Made by **Siddarth Nyati** as an independent concept. Not affiliated with Duolingo. The characters here are original; Duolingo's own cast stays theirs.
